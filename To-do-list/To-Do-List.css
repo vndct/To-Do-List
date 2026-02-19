@@ -1,0 +1,12 @@
+body{
+    background-color:aqua;
+}
+
+.container{
+    border: 2px solid white;
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    margin: auto;
+    
+}
